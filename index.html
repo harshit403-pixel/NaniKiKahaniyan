@@ -5,6 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nani ki Kahani</title>
+  <link rel="icon" type="image/png" href="./images/favicon.png">
   <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/CustomEase.min.js"></script>
   <style>
@@ -14,8 +15,13 @@
       display: grid;
       place-content: center;
       gap: 20px;
-      background: #0e4287;
+      background: #ffffff;
       font-family: system-ui, sans-serif;
+
+      /* background-image: url(./images/bg.png);
+      background-position: center;
+      background-size: cover;
+       */
     }
 
     h1 {
@@ -53,10 +59,11 @@
 
     .book {
       position: relative;
-      width: min(720px, 80vw);
+      width: min(920px, 80vw);
       aspect-ratio: 16 / 9;
       perspective: 2600px;
       cursor: pointer;
+
     }
 
     .book::before {
@@ -142,7 +149,7 @@
 
 <body>
 
-  <h1>ScrapBook</h1>
+  <h1>- नानी की  कहानियां -</h1>
 
   <svg width="0" height="0" aria-hidden="true">
     <filter id="motion-blur-light"><feGaussianBlur stdDeviation="5 0" /></filter>
@@ -161,12 +168,13 @@
 
   <script>
     const pages = [
-      { src: "images/hindi.png", title: "kahani" },
-      { src: "images/hindi2.png", title: "kahani 2" },
-      { src: "images/hindi3.png", title: "kahani 3" },
-      { src: "images/hindi4.png", title: "kahani 4" },
-      { src: "images/hindi5.png", title: "kahani 5" },
-      { src: "images/hindi6.png", title: "kahani 6" },
+{ src: "images/hindi2.png", title: "क्रमांक 1" },
+{ src: "images/hindi3.png", title: "क्रमांक 2" },
+{ src: "images/hindi4.png", title: "क्रमांक 3" },
+{ src: "images/hindi5.png", title: "क्रमांक 4" },
+{ src: "images/hindi6.png", title: "क्रमांक 5" },
+{ src: "images/hindi7.png", title: "क्रमांक 6" },
+{ src: "images/hindi8.png", title: "क्रमांक 7" },
       
     ];
 
