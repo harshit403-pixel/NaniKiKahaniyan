@@ -15,19 +15,21 @@
       display: grid;
       place-content: center;
       gap: 20px;
-      background: #ffffff;
+      /* background: #ffffff; */
       font-family: system-ui, sans-serif;
 
-      /* background-image: url(./images/bg.png);
+      background-image: url(./images/bg.png);
       background-position: center;
       background-size: cover;
-       */
+      backdrop-filter: blur(.2px);
+      
     }
 
     h1 {
       margin: 0;
       text-align: center;
       font: 500 2.4rem Georgia, serif;
+      color: white;
     }
 
     .stage {
@@ -42,18 +44,20 @@
       font-size: 12px;
       letter-spacing: .15em;
       text-transform: uppercase;
-      color: #8a8d97;
+      color: #9ea1a8;
     }
 
     .arrow {
       border: 0;
       background: none;
       font-size: 36px;
-      color: #aaa;
+      color: #e8e7e7;
       cursor: pointer;
+      transition: all ease .2s;
     }
 
     .arrow:hover {
+      scale: 1.5;
       color: #111;
     }
 
@@ -173,8 +177,7 @@
 { src: "images/hindi4.png", title: "क्रमांक 3" },
 { src: "images/hindi5.png", title: "क्रमांक 4" },
 { src: "images/hindi6.png", title: "क्रमांक 5" },
-{ src: "images/hindi7.png", title: "क्रमांक 6" },
-{ src: "images/hindi8.png", title: "क्रमांक 7" },
+
       
     ];
 
